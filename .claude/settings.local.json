@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(head -20)",
+      "Bash(npx create-next-app@14 . --typescript --tailwind --app --src-dir --import-alias \"@/*\" --no-eslint --yes)",
+      "Read(//c/Users/erjon/OneDrive/Desktop/**)",
+      "Bash(npx create-next-app@14 matrons-next --typescript --tailwind --app --src-dir --import-alias \"@/*\" --no-eslint --yes)",
+      "Bash(npx tsc *)"
+    ]
+  }
+}
